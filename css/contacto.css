@@ -1,0 +1,159 @@
+.seccion-formulario-contacto,.seccion-ubicacion {
+    margin-bottom: 40px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #fefefe;
+}
+
+.formulario-contacto {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 25px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.campo-formulario {
+    margin-bottom: 18px;
+}
+
+.campo-formulario label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #003366;
+}
+
+.campo-formulario input[type="text"],
+.campo-formulario input[type="email"],
+.campo-formulario input[type="tel"],
+.campo-formulario textarea {
+    width: calc(100% - 22px);
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+    transition: border-color 0.3s ease;
+}
+
+.campo-formulario input:focus,
+.campo-formulario textarea:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0,123,255,0.3);
+}
+
+input[required] {
+    background-color: #fffaf0;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.boton-enviar {
+    display: block;
+    width: 100%;
+    padding: 12px 20px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.boton-enviar:hover {
+    background-color: #218838;
+}
+
+/* Solo el address de la sección ubicación */
+.seccion-ubicacion address {
+    font-style: normal;
+    line-height: 1.8;
+    background-color: #f0f0f0;
+    padding: 15px;
+    border-left: 4px solid #0056b3;
+    border-radius: 0 5px 5px 0;
+}
+
+.seccion-ubicacion address strong {
+    color: #003366;
+    font-size: 1.1em;
+}
+
+.seccion-ubicacion address a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.seccion-ubicacion address a:hover {
+    text-decoration: underline;
+}
+
+/* Footer sin fondo gris */
+.footer address {
+    font-style: normal;
+    background-color: transparent;
+    border: none;
+    padding: 0;
+    margin-bottom: 0.5rem;
+    color: #fff;
+}
+
+.map-container {
+    height: 400px;
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    border-radius: 15px;
+    display: block;
+}
+
+
+body.modo-oscuro.seccion-formulario-contacto,
+body.modo-oscuro.seccion-ubicacion {
+    background-color: #2a2a2a;
+    border-color: #444;
+}
+
+body.modo-oscuro.formulario-contacto {
+    background-color: #1e1e1e;
+    border-color: #444;
+}
+
+body.modo-oscuro.campo-formulario label {
+    color: #e0e0e0;
+}
+
+body.modo-oscuro.campo-formulario input,
+body.modo-oscuro.campo-formulario textarea {
+    background-color: #2a2a2a;
+    border-color: #555;
+    color: #e0e0e0;
+}
+
+body.modo-oscuro input[required] {
+    background-color: #3a3520;
+}
+
+body.modo-oscuro.seccion-ubicacion address {
+    background-color: #2a2a2a;
+    border-left-color: #00aaff;
+    color: #e0e0e0;
+}
+
+body.modo-oscuro.seccion-ubicacion address strong {
+    color: #00aaff;
+}
+
+body.modo-oscuro.seccion-ubicacion address a {
+    color: #529bfc;
+}

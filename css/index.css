@@ -1,0 +1,77 @@
+.hero-section {
+    text-align: center;
+    margin-bottom: 40px;
+    padding: 30px;
+    background: linear-gradient(to right, #e0f2f7, #c1e7f3);
+    border-radius: 8px;
+}
+
+.hero-section p {
+    max-width: 800px;
+    margin: 15px auto;
+}
+
+.seccion-galeria {
+    margin-bottom: 60px;
+}
+
+.image-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.gallery-image {
+    width: 100%;
+    height: 200px; 
+    object-fit: cover; 
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.gallery-image:hover {
+    transform: scale(1.03);
+}
+
+.gallery-caption {
+    text-align: center;
+    margin-top: 10px;
+    font-style: italic;
+}
+
+.aside-info {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-left: 5px solid #007bff;
+    border-radius: 0 8px 8px 0;
+    margin-top: 30px;
+}
+
+.titulo-aside {
+    color: #007bff;
+    margin-top: 0;
+}
+
+.porque-elegirnos {
+    list-style: disc;
+    padding-left: 20px;
+}
+
+.porque-elegirnos li {
+    margin-bottom: 8px;
+}
+
+.link-interno {
+    font-family: 'Arial', sans-serif;
+    text-decoration: none;
+    font-size: 30px;
+    margin: 20px;
+    color: #0056b3;
+}
+
+.link-interno {
+    text-align: center;
+}
